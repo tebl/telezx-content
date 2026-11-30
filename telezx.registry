@@ -61,15 +61,18 @@ ZXRegistry:
         0x1982:
             abbreviation: '1982'
             description: '1982'
-            tags: []
+            tags:
+            - timeline
         0x1983:
             abbreviation: '1983'
             description: '1983'
-            tags: []
+            tags:
+            - timeline
         0x1984:
             abbreviation: '1984'
             description: '1984'
-            tags: []
+            tags:
+            - timeline
         0x1985:
             abbreviation: '1985'
             description: '1985'
@@ -78,10 +81,111 @@ ZXRegistry:
         0x1986:
             abbreviation: '1986'
             description: '1986'
-            tags: []
+            tags:
+            - timeline
+        0x1987:
+            abbreviation: '1987'
+            description: '1987'
+            tags:
+            - timeline
+        0x1988:
+            abbreviation: '1988'
+            description: '1988'
+            tags:
+            - timeline
+        0x1989:
+            abbreviation: '1989'
+            description: '1989'
+            tags:
+            - timeline
+        0x1990:
+            abbreviation: '1990'
+            description: '1990'
+            tags:
+            - timeline
+        0x1991:
+            abbreviation: '1991'
+            description: '1991'
+            tags:
+            - timeline
+        0x1992:
+            abbreviation: '1992'
+            description: '1992'
+            tags:
+            - timeline
+        0x1993:
+            abbreviation: '1993'
+            description: '1993'
+            tags:
+            - timeline
+        0x1994:
+            abbreviation: '1994'
+            description: '1994'
+            tags:
+            - timeline
+        0x1995:
+            abbreviation: '1995'
+            description: '1995'
+            tags:
+            - timeline
+        0x1996:
+            abbreviation: '1996'
+            description: '1996'
+            tags:
+            - timeline
+        0x1997:
+            abbreviation: '1997'
+            description: '1997'
+            tags:
+            - timeline
+        0x1998:
+            abbreviation: '1998'
+            description: '1998'
+            tags:
+            - timeline
+        0x1999:
+            abbreviation: '1999'
+            description: '1999'
+            tags:
+            - timeline
+        0x2014:
+            abbreviation: '2014'
+            description: '2014'
+            tags:
+            - timeline
         0x2015:
             abbreviation: '2015'
             description: '2015'
+            tags:
+            - timeline
+        0x2016:
+            abbreviation: '2016'
+            description: '2016'
+            tags:
+            - timeline
+        0x2017:
+            abbreviation: '2017'
+            description: '2017'
+            tags:
+            - timeline
+        0x2018:
+            abbreviation: '2018'
+            description: '2018'
+            tags:
+            - timeline
+        0x2019:
+            abbreviation: '2019'
+            description: '2019'
+            tags:
+            - timeline
+        0x2020:
+            abbreviation: '2020'
+            description: '2020'
+            tags:
+            - timeline
+        0x2021:
+            abbreviation: '2021'
+            description: '2021'
             tags:
             - timeline
         0x2201:

@@ -1,0 +1,59 @@
+ZXDocument:
+    abbreviation: '2021'
+    cycle_details:
+        enabled: false
+        period: 20
+        start_at: 0
+    description: '2021'
+    document_id: 0x2021
+    include_toc: true
+    link_a: 0x1980
+    link_a_txt: null
+    link_b: 0x2020
+    link_b_txt: null
+    link_c: null
+    link_c_txt: null
+    pages:
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 00.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 01.zxtoken
+    -   ZXPage_Overlay:
+            scr_about:
+                author: TeleZX
+                license: CC BY 4.0
+                source: ZEsarUX Screenshot
+                title: "Travel Through Time Volume 1: Northern Lights 2021 Zosya Entertainment"
+            scr_path: 02-Travel-Through-Time.scr
+            text_attribute: 0x78
+            text_blank_character: _
+            text_lines:
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            text_link_attribute: 0x7B
+    tags:
+    - timeline
