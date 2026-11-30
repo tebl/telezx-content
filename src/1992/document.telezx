@@ -11,7 +11,7 @@ ZXDocument:
     link_a_txt: null
     link_b: 0x1991
     link_b_txt: null
-    link_c: 0x1992
+    link_c: 0x1993
     link_c_txt: null
     pages:
     -   ZXPage_Token:
