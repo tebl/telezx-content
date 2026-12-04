@@ -19,5 +19,8 @@ ZXDocument:
             zxtoken_path: 00.zxtoken
     -   ZXPage_Token:
             export_as: TKN
+            zxtoken_path: 02.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
             zxtoken_path: 01.zxtoken
     tags: []
