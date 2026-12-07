@@ -20,5 +20,40 @@ ZXDocument:
     -   ZXPage_Token:
             export_as: TKN
             zxtoken_path: 01.zxtoken
+    -   ZXPage_Overlay:
+            scr_about:
+                author: TeleZX
+                license: CC BY 4.0
+                source: ZEsarUX Screenshot
+                title: Hudson Hawk 1991 Ocean Software
+            scr_path: 02-Hudson-Hawk.scr
+            text_attribute: 0x78
+            text_blank_character: _
+            text_lines:
+            - "                                "
+            - "                                "
+            - "                                "
+            - "        _Hudson Hawk____        "
+            - "        _Ocean Software_        "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            - "                                "
+            text_link_attribute: 0x7B
     tags:
     - timeline

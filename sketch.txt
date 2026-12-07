@@ -29,7 +29,8 @@
 2308            ZX Spectrum +2A
 2309            ZX Spectrum +2B
 230A            ZX Spectrum +3
-2308    23FC    <entries>
+230B            SAM Coupe
+230C    23FC    <entries>
 23FD            ZX Spectrum Next
 23FE            Harlequin 48k
 23FF            TheSpectrum
