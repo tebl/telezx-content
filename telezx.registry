@@ -256,6 +256,10 @@ ZXRegistry:
             include_toc: false
             tags:
             - genres
+        0x30FF:
+            abbreviation: Rating
+            description: Games Rating System
+            tags: []
         0x3100:
             abbreviation: JETPAC
             description: Jet Pac

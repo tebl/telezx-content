@@ -74,7 +74,8 @@
 3018            Sports
 3019            <entries>
 301A            Strategy
-        30FF    <reserved genres>
+        30FE    <reserved genres>
+30FF            Game rating system
 3100    3DFF    <game entries>
 3E00    3EFF    Cheats
 3F00            Software
