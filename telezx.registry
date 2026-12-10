@@ -13,6 +13,10 @@ ZXRegistry:
             abbreviation: Updates
             description: What's new?
             tags: []
+        0x1500:
+            abbreviation: FUN
+            description: Entertainment
+            tags: []
         0x1501:
             abbreviation: null
             description: Entertainment
@@ -36,7 +40,8 @@ ZXRegistry:
         0x1700:
             abbreviation: OnTube
             description: On the Tube
-            tags: []
+            tags:
+            - entertainment
         0x1701:
             abbreviation: List
             description: On the tube
