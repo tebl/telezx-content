@@ -1,0 +1,35 @@
+ZXDocument:
+    abbreviation: null
+    cycle_details:
+        enabled: false
+        period: 20
+        start_at: 0
+    description: null
+    document_id: 0x3203
+    include_toc: false
+    link_a: 0x3103
+    link_a_txt: Hib1
+    link_b: null
+    link_b_txt: null
+    link_c: null
+    link_c_txt: null
+    pages:
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 00.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 01.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 02.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 03.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 04.zxtoken
+    -   ZXPage_Token:
+            export_as: TKN
+            zxtoken_path: 05.zxtoken
+    tags: []

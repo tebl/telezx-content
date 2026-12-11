@@ -261,6 +261,10 @@ ZXRegistry:
             include_toc: false
             tags:
             - genres
+        0x301D:
+            abbreviation: null
+            description: 'Games: Text Adventure'
+            tags: []
         0x30FF:
             abbreviation: Rating
             description: Games Rating System
@@ -452,6 +456,19 @@ ZXRegistry:
             export_link_c: null
             export_link_c_txt: null
             name: genre_reading
+            tag_group: null
+        genre_text_adventure:
+            export_abbreviation: null
+            export_description: "Games: Text Adventure"
+            export_id: 0x301D
+            export_include_toc: true
+            export_link_a: 0x3001
+            export_link_a_txt: null
+            export_link_b: null
+            export_link_b_txt: null
+            export_link_c: null
+            export_link_c_txt: null
+            name: genre_text_adventure
             tag_group: null
         genres:
             export_abbreviation: "Genre"

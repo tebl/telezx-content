@@ -75,6 +75,9 @@
 3018            Sports
 3019            <entries>
 301A            Strategy
+301B            <entries>
+301C            Text Adventure
+301D            <entries>
         30FE    <reserved genres>
 30FF            Game rating system
 3100    3DFF    <game entries>
@@ -118,6 +121,8 @@
 9000            Programming
 9100            Basic
 9200            Z80
+
+AA00    AFFF    <random bits and pieces>
 
 FF00    FF19    TOC
 FFF0            Test pages
