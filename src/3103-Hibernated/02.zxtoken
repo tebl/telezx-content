@@ -436,31 +436,31 @@ ZXToken:
                 char_code: 32
                 inverted: -1
             11:
-                attribute: 56
+                attribute: 57
                 char_code: 73
                 inverted: -1
             12:
-                attribute: 56
+                attribute: 57
                 char_code: 110
                 inverted: -1
             13:
-                attribute: 56
+                attribute: 57
                 char_code: 102
                 inverted: -1
             14:
-                attribute: 56
+                attribute: 57
                 char_code: 111
                 inverted: -1
             15:
-                attribute: 56
+                attribute: 57
                 char_code: 99
                 inverted: -1
             16:
-                attribute: 56
+                attribute: 57
                 char_code: 111
                 inverted: -1
             17:
-                attribute: 56
+                attribute: 57
                 char_code: 109
                 inverted: -1
             18:

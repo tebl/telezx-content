@@ -2411,27 +2411,27 @@ ZXToken:
                 char_code: 32
                 inverted: -1
             21:
-                attribute: 56
+                attribute: 57
                 char_code: 99
                 inverted: -1
             22:
-                attribute: 56
+                attribute: 57
                 char_code: 111
                 inverted: -1
             23:
-                attribute: 56
+                attribute: 59
                 char_code: 108
                 inverted: -1
             24:
-                attribute: 56
+                attribute: 59
                 char_code: 111
                 inverted: -1
             25:
-                attribute: 56
+                attribute: 58
                 char_code: 117
                 inverted: -1
             26:
-                attribute: 56
+                attribute: 58
                 char_code: 114
                 inverted: -1
             27:
