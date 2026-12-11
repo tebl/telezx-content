@@ -1,10 +1,10 @@
 ZXDocument:
-    abbreviation: null
+    abbreviation: "Hib1"
     cycle_details:
         enabled: false
         period: 20
         start_at: 0
-    description: null
+    description: "Hibernated 1"
     document_id: 0x3103
     include_toc: true
     link_a: 0x3000

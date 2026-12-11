@@ -286,6 +286,11 @@ ZXRegistry:
             description: Kane
             tags:
             - genre_action
+        0x3103:
+            abbreviation: Hib1
+            description: Hibernated 1
+            tags:
+            - genre_text_adventure
         0x5200:
             abbreviation: OnShelf
             description: Reading corner
