@@ -264,7 +264,8 @@ ZXRegistry:
         0x301D:
             abbreviation: null
             description: 'Games: Text Adventure'
-            tags: []
+            tags:
+            - genres
         0x30FF:
             abbreviation: Rating
             description: Games Rating System
@@ -469,7 +470,7 @@ ZXRegistry:
             export_link_c: null
             export_link_c_txt: null
             name: genre_text_adventure
-            tag_group: null
+            tag_group: genres
         genres:
             export_abbreviation: "Genre"
             export_description: "Games: Genres"
