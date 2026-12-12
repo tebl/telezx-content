@@ -731,47 +731,47 @@ ZXToken:
                 inverted: -1
             20:
                 attribute: 56
-                char_code: 32
+                char_code: 44
                 inverted: -1
             21:
                 attribute: 56
-                char_code: 116
+                char_code: 32
                 inverted: -1
             22:
                 attribute: 56
-                char_code: 104
+                char_code: 116
                 inverted: -1
             23:
                 attribute: 56
-                char_code: 101
+                char_code: 104
                 inverted: -1
             24:
                 attribute: 56
-                char_code: 110
+                char_code: 101
                 inverted: -1
             25:
                 attribute: 56
-                char_code: 32
+                char_code: 110
                 inverted: -1
             26:
                 attribute: 56
-                char_code: 121
+                char_code: 32
                 inverted: -1
             27:
                 attribute: 56
-                char_code: 111
+                char_code: 73
                 inverted: -1
             28:
                 attribute: 56
-                char_code: 117
+                char_code: 32
                 inverted: -1
             29:
-                attribute: -1
-                char_code: -1
+                attribute: 56
+                char_code: 32
                 inverted: -1
             30:
                 attribute: 56
-                char_code: 73
+                char_code: 32
                 inverted: -1
             31:
                 attribute: -1
