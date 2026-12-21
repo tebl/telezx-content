@@ -1,0 +1,2 @@
+# TeleZX-Content
+TeleZX is a sort of TeleText for the ZX Spectrum. The [software](https://github.com/tebl/telezx) itself is found within its own repository, TeleZX-Content is the content created for it. For an online client see [tebl.github.io/telezx](https://tebl.github.io/telezx/).
